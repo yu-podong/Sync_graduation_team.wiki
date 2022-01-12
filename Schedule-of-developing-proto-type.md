@@ -11,3 +11,6 @@ Between 10 January  and 16 January is 'first week' of the below table.
 |4주차|접견자 기능 구현 (신규약속, 요청된 약속 리스트 기능)|
 |5주차| '' |
 |6주차|testing & 미흡한 부분 수정|
+
+
+> After winter vacation, we will check whether planned schedule is done or not, write insufficient content and apply our project.
