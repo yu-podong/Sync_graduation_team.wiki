@@ -3,6 +3,8 @@ Our team started this schedule on 10, January.
 
 Between 10 January  and 16 January is 'first week' of the below table.
 
+And, We have discussion every Monday 8:30 p.m.
+
 | 주차 | 진행내용 |
 |:---:|:---:|
 |1주차|변경사항 문서에 반영|
