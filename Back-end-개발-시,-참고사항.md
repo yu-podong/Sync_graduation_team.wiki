@@ -490,3 +490,21 @@ Controller : dto데이터를 프론트엔드에 JSON으로 응답
 </details>
 
 
+# Error Code
+<details>
+<summary>Error Code 정리</summary>
+<div markdown="1">   
+아마 error처리를 front에서 해야하는데 서버가 응답하는 status code를 활용해야 할 수도 있어서 일단 적어요!
+
+
+- STATUS 1~10 : JWT 관련
+    - STATUS 1 :  front단에서 REFRESH_TOEKN을 사용자의 개입 없이(별도의 처리 없이) 코드로 가져와야 합니다.
+    - STATUS 2 :  AccessToken & RefreshToken 을 헤더에 실어서 재발급했습니다. front단에서는 사용자의 개입 없이(별도의 처리 없이) 코드로 로그인을해야 합니다.
+    - STATUS 3 : RefreshToken이 DB의 Toekn과 일치하지 않습니다.
+    
+- STATUS 10~20 : 로그인 & 로그아웃 관련
+    - STATUS 13 : 로그아웃 페이지로 이동 시켜 주세요!
+
+</div>
+</details>
+
